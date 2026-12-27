@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Truck Race • Fun Builds</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8e8;color:#172441;font:16px system-ui,sans-serif;--ink:#172441;--gold:#ffce38}main{max-width:1150px;width:94%;margin:auto;padding:23px 0}header,.row,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px}h1,h2,p{margin:0}h1,h2,.race{font-style:italic;font-weight:1000;letter-spacing:-1.6px;text-transform:uppercase}h1{font-size:clamp(25px,4vw,42px);line-height:1}h1 span{color:#f35431}.flag{display:inline-block;width:46px;height:32px;background:repeating-conic-gradient(#172441 0 25%,white 0 50%) 0/16px 16px;transform:skew(-12deg);margin:0 12px 0 5px}button,input,select{font:inherit;color:inherit;font-weight:700;border:2px solid var(--ink);border-radius:12px;background:white;padding:10px 13px;min-width:0}button,select{cursor:pointer}button:hover{filter:brightness(.95);transform:translateY(-1px)}button:active{transform:translateY(2px)}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],.dark{background:var(--ink);color:white}.race,.gold{background:var(--gold);box-shadow:0 4px var(--ink)}.race{font-size:21px;letter-spacing:-.5px;padding:12px 24px}nav{margin:25px 0 18px}nav button{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;font-size:18px;padding:3px 8px;overflow:hidden}nav svg{width:96px;max-width:43%}nav span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(345px,1fr);gap:20px}section,dialog{background:white;border:2.5px solid var(--ink);border-radius:21px;box-shadow:0 5px var(--ink);overflow:hidden}aside,.tools{padding:20px}aside{display:grid;gap:13px}label,.label{display:block;font-size:13px;font-weight:850;text-transform:uppercase;letter-spacing:.6px}label input,label select{display:block;width:100%;margin-top:6px;text-transform:none;letter-spacing:0;font-size:16px}small,p{font-size:14px;line-height:1.45}#scene,.track{background:#95e3ff;position:relative}#scene{border-bottom:3px solid;isolation:isolate}#scene>svg:last-child{position:relative;display:block;width:100%;touch-action:none;cursor:crosshair}.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.tools{display:grid;gap:15px}.controls{flex-wrap:wrap;justify-content:flex-start}.controls button{font-size:14px;padding:8px 12px}#palette{display:flex;justify-content:space-between;gap:6px}#palette button{width:9%;max-width:46px;padding:0;aspect-ratio:1;border-radius:50%;box-shadow:inset 0 -5px #0002}#palette button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px}#prompt{width:100%;font-size:15px;font-weight:500}.row>*{min-width:0}.grow{flex:1}input[type=range]{accent-color:#f35431;padding:0}.stats{background:#eef3fc;padding:12px;border-radius:12px;font-weight:650}details{font-size:14px;line-height:1.55}summary{cursor:pointer;font-weight:800}dialog{max-width:min(480px,93%);color:inherit;line-height:1.6}dialog::backdrop{background:#17244199}dialog p{margin:15px 0}#arena{margin-top:28px}.lane{height:clamp(105px,15vw,160px);background:#58627b;border-bottom:4px dashed white;position:relative}.runner{position:absolute;width:24%;bottom:4%;left:0}.runner svg{display:block;width:100%}.lane b{position:absolute;left:10px;top:4px;color:white;z-index:2;text-shadow:1px 1px 2px black}.lane:after{content:'';position:absolute;left:93%;width:24px;height:100%;background:repeating-conic-gradient(white 0 25%,#172441 0 50%) 0/20px 20px}.track{padding:20px;text-align:center}#result{position:relative;font-size:24px;text-transform:none;letter-spacing:0;overflow-wrap:anywhere}footer{text-align:center;margin:20px 0;font-size:14px} [hidden]{display:none!important}
+@media(max-width:850px){article{grid-template-columns:1fr}nav button{flex-direction:column;gap:0;font-size:15px}nav svg{max-width:85%}nav span{max-width:100%}.race{font-size:16px;padding:10px}.flag{width:24px;height:24px;margin-right:6px}.tools,aside{padding:14px}main{padding-top:15px}.controls{gap:6px}.controls button{padding:8px}nav{margin:18px 0 12px}}
+@media(prefers-reduced-motion:reduce){button:hover,button:active{transform:none}}
+
+#editor{width:min(830px,96vw);max-width:96vw;padding:18px;overflow:auto;max-height:94dvh}
+#editor h2{overflow-wrap:anywhere}
+#pad{display:block;width:100%;background:white;touch-action:none;outline:3px solid var(--ink);border-radius:10px;margin:15px auto;max-width:130vh}
+#editor{background:#fff8e8}
+#editor p{margin:8px 0}
+#message{color:#a22d17;font-weight:700}
+.actions{margin:12px 0 18px}.wind{display:grid;grid-template-columns:1fr .85fr 1fr;align-items:center;margin-bottom:22px;gap:16px;padding:16px 20px;background:#e1f7ff;overflow:visible}.wind h2{font-size:23px;margin-bottom:5px}.wind summary{margin-top:6px}.wind button{padding:7px 10px;font-size:14px}#nose{display:flex;gap:5px;margin-top:10px}#flow svg{display:block;width:100%}#pace{font-size:20px}#cost{margin-top:6px}#level{float:right}.wind input{width:100%}
+@keyframes breeze{to{stroke-dashoffset:-42}}
+@media(prefers-reduced-motion:no-preference){#flow path{animation:breeze var(--wind) linear infinite}}
+@media(max-width:940px){.wind{grid-template-columns:1fr 1fr}.wind>div:last-child{grid-column:1/-1}}
+@media(max-width:590px){.wind{grid-template-columns:1fr;padding:14px;gap:6px}#flow{max-width:225px;margin:auto}#nose button{flex:1}.lane b{font-size:12px}}
+#make{flex-shrink:0}
+#magic button{flex:1;padding:5px;min-width:61px;font-size:13px}
+#magic svg{display:block;margin:auto;width:43px;height:43px}
+</style>
+<link rel="icon" href="../brand.svg">
+<link rel="stylesheet" href="../brand.css">
+<body data-page="truck"><script src="../brand.js"></script>
+<main><header><h1><i class="flag"></i>Truck <span>Race</span></h1><button class="race" id="go">Race ➜</button></header>
+<div id="garage"><nav aria-label="Choose a driver"></nav><div class="row actions"><button id="rename">✎ Manage players</button><button class="gold" id="draw">✎ Draw it!</button></div>
+<section class="wind">
+<div><h2>Aerodynamics</h2><p>Air pushes back as you drive. That’s <b>drag</b>. Try a smoother front at the same power and watch your speed change.</p>
+<div id="nose"><button>Boxy</button><button>Standard</button><button>Sleek</button></div></div>
+<div id="flow" aria-hidden="true"></div>
+<div><label>Engine speed <output id="level"></output><input id="speed" type="range" min="1" max="10"></label>
+<div class="row"><b id="drag"></b><strong id="pace"></strong></div><p id="cost" aria-live="polite"></p>
+<details><summary>How it works</summary><p id="numbers"></p>Truck shape sets drag. Tall sketches catch more air. Boxy adds 2 drag, sleek removes 2 (minimum 1). Air loss = drag × (1 + engine speed² ÷ 20), rounded. Race speed = 50 + power − 3 × weight − air loss. Highest speed wins. These are game points.</details></div>
+</section>
+<article><section><div id="scene"></div><div class="tools">
+<div class="row"><h2>Paint shop</h2><div><button id="undo">↶ Undo</button> <button id="clear">Clear art</button></div></div>
+<div id="palette"></div><div class="controls" id="tools"><button>✎ Brush</button><button>◉ Fill part</button><button>★ Stamp</button><button>Body color</button></div>
+<p id="hint"></p>
+<div class="label">Wizard stickers</div><div id="magic" class="controls"></div></div></section>
+<section><aside>
+<label>Describe your truck<input id="prompt" placeholder="Blue monster truck with a star speed 9"></label>
+<div class="row"><button class="grow" id="apply">Apply ↵</button><button id="voice">🎙 Voice</button></div>
+<p id="feedback" role="status">Press Enter to apply your words. Draw it! opens the sketch pad.</p>
+<details><summary>Words I know & voice privacy</summary>English keywords only. Say tow, monster, trailer or pickup. Pick red, orange, yellow, green, teal, blue, purple, pink, white or black. Add bolt, star, stripes or plain. Say speed 1–10, fast (10) or slow (3). Last match wins per setting. No negation or part-specific instructions. Voice may send audio to your browser’s speech service. Typing stays local.</details>
+<div class="row"><label class="grow">Truck<select id="type"><option value="tow">Tow truck</option><option value="monster">Monster</option><option value="trailer">Trailer</option><option value="pickup">Pickup</option></select></label><label class="grow">Sticker<select id="decal"><option value="bolt">⚡ Bolt</option><option value="star">Star</option><option value="stripes">Stripes</option><option value="plain">None</option></select></label></div>
+</aside></section></article></div>
+<section id="arena" hidden><div class="track"><h2 id="result" aria-live="polite"></h2></div><div id="lanes"></div><div class="row tools" style="display:flex"><button id="back">← Edit trucks</button><button class="gold" id="again">Race again</button></div></section>
+<footer>2–6 drivers · Designs last until you reload · Game physics only</footer></main>
+<dialog id="consent"><h2>Use voice?</h2><p>Your browser may send your voice to an online service for speech recognition. This game does not record or save audio. Use English keywords only and skip private details. Ask a grown-up first. You can always type instead.</p><div class="row"><button id="cancel">Type instead</button><button class="gold" id="speak">Start listening</button></div></dialog>
+<dialog id="editor" aria-labelledby="artist">
+<div class="row"><h2 id="artist"></h2><button id="leave">Back</button></div>
+<p id="tip">Draw a big side view facing right. Trace the roof, nose and bottom. We’ll add wheels!</p>
+<div class="controls"><button id="pencil">✎ Pencil</button><button id="join">Connect dots</button><button id="rub">Eraser</button><button id="revert">↶ Undo</button><button id="wipe">Clear</button><button id="example">Try example</button></div>
+<canvas id="pad" width="720" height="340" aria-label="Draw a truck outline here"></canvas>
+<p role="status" id="message"></p>
+<div class="row"><p>We trace the highest and lowest lines, join gaps and thicken thin bits. Inside details won’t transfer. Add them with paint! Back keeps your draft without changing the racer.</p><button id="make" class="gold">Make truck ➜</button></div>
+</dialog>
+<script src="sketch.js"></script><script src="engine.js"></script><script src="art.js"></script><script src="../players.js"></script><script src="app.js"></script><script src="pad.js"></script></body></html>

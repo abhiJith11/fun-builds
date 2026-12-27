@@ -1,0 +1,71 @@
+:root{--fb-ink:#172441;--fb-paper:#fff9ed;--fb-gold:#ffcf38;--fb-coral:#f45431;--fb-edge:2px solid var(--fb-ink)}
+body{background:var(--fb-paper);color:var(--fb-ink);font-family:system-ui,sans-serif}
+.fb-bar{background:#fffefa;border-bottom:var(--fb-edge)}
+.fb-inner,.fb-brand,.fb-links{display:flex;align-items:center}
+.fb-inner{width:min(1150px,94%);margin:auto;justify-content:space-between;padding:14px 0}
+.fb-bar a,.fb-notice a{color:var(--fb-ink);text-decoration:none}
+.fb-brand{font-weight:1000;font-size:29px;letter-spacing:-1.8px;line-height:1}
+.fb-brand img{margin-right:9px}
+.fb-brand span{color:var(--fb-coral)}
+.fb-links{gap:6px}
+.fb-links a{font-size:15px;font-weight:750;padding:9px 16px;border-radius:24px;border:2px solid transparent}
+.fb-links a:hover{background:#fff0bf}
+.fb-links [aria-current],.fb-notice a{background:var(--fb-gold);border:var(--fb-edge);box-shadow:0 3px var(--fb-ink)}
+.fb-notice{width:min(390px,92%);padding:24px;background:white;color:var(--fb-ink);border:var(--fb-edge);border-radius:22px;box-shadow:0 5px var(--fb-ink)}
+.fb-notice::backdrop{background:#17244199}
+.fb-notice p{margin:14px 0;font-size:16px;line-height:1.5}
+.fb-notice a{display:block;text-align:center;font-weight:800;border-radius:12px;padding:12px;margin-bottom:16px}
+.fb-notice button{width:49%;border:0;background:white;font-size:15px;padding:10px 4px}
+.fb-notice button:hover{background:var(--fb-paper)}
+:focus-visible{outline:3px solid #6353ea;outline-offset:4px}
+body main{width:min(1150px,94%);margin:auto}
+body main>header{padding:24px 0}
+body main>header h1{font-weight:950;font-size:clamp(26px,4vw,40px);letter-spacing:-.055em;text-transform:none;font-style:normal}
+body main>header h1 span{color:var(--fb-coral)}
+#garage nav{margin-top:0}
+[data-page=tumble] section{border:var(--fb-edge);box-shadow:0 5px var(--fb-ink);border-radius:21px}
+[data-page=tumble] #listen,[data-page=tumble] form .primary,[data-page=home] strong{background:var(--fb-gold);color:var(--fb-ink);font-weight:850;border:var(--fb-edge);box-shadow:0 3px var(--fb-ink);border-radius:12px}
+[data-page=tumble] #listen:hover,[data-page=home] section a:hover strong{background:#ffdf75}
+[data-page=tumble] nav button{border:var(--fb-edge)}
+[data-page=tumble] nav button[aria-pressed=true]{background:var(--fb-ink);color:white;padding:12px 3px}
+[data-page=tumble] .player{border:1.5px solid var(--fb-ink)}
+[data-page=home] main{max-width:1040px;padding:42px 0}
+[data-page=home] strong{align-self:flex-start;padding:10px 16px;font-size:16px}
+[data-page=home] section p{margin:12px 0 22px}
+[data-page=home] main>p{margin:10px 0;color:#45526a}
+@media(max-width:620px){
+ .fb-inner{flex-direction:column;gap:10px;padding:10px 0 14px}
+ .fb-brand{font-size:25px}
+ .fb-brand img{width:34px;height:34px}
+ .fb-links{gap:2px}
+ .fb-links a{font-size:14px;padding:7px 11px}
+ body main>header{padding:18px 0}
+ [data-page=home] main{padding:26px 0}
+ [data-page=home] section{margin:22px 0}
+ [data-page=home] h2{font-size:25px}
+}
+@media(prefers-reduced-motion:reduce){body section a:hover{transform:none}}
+@media(min-width:680px) and (max-width:850px){
+ [data-page=home] section div{padding:18px}
+ [data-page=home] h2{font-size:23px}
+}
+.names-box{width:min(385px,93%);padding:22px;border:var(--fb-edge);box-shadow:0 5px var(--fb-ink)}
+.names-box label{display:block;margin:14px 0;color:var(--fb-ink);font-weight:700}
+.names-box input{display:block;margin-top:4px;width:100%;border:var(--fb-edge);border-radius:10px;padding:10px;font:16px system-ui;color:inherit}
+.names-box .gold{background:var(--fb-gold);border:var(--fb-edge)}
+#rename{font-size:14px;border:var(--fb-edge);background:white;padding:9px 12px}
+[data-page=tumble] nav button,.info,#leader,#log span,.lane b{min-width:0;overflow-wrap:anywhere}
+[data-page=tumble] #rename{margin-top:14px}
+.names-box{overflow:auto;max-height:92dvh}
+.names-box .fields .row{margin:10px 0}
+.names-box .fields input{min-width:0;margin:0}
+.names-box .fields button{font-size:13px;color:#9c2e21}
+.names-box [role=status]{font-size:14px;margin:12px 0}
+.names-box .add{background:#d6faea}
+.names-box button:disabled{opacity:.4;cursor:default}
+main nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr))}
+[data-page=truck] main nav{grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr))}
+@media(max-width:600px){body main nav,[data-page=truck] main nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#lanes:has(.lane:nth-child(4)) .lane{height:clamp(82px,11vh,130px)}
+#lanes:has(.lane:nth-child(4)) .runner{max-width:16vh}
+#lanes:has(.lane:nth-child(4)) .lane:after{left:91%}
