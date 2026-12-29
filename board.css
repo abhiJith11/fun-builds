@@ -1,0 +1,21 @@
+#ideas{margin:45px 0 26px}#ideas .ib-title,#ideas h3{display:flex;align-items:center;justify-content:space-between;gap:5px}
+#ideas h2{font-size:26px}#ideas p{font-size:14px}
+#ideas button,#ideas select,#ideas input,#ideas textarea{font:inherit;color:inherit;border:2px solid;border-radius:10px;background:white;padding:8px 10px}
+#ideas button,#ideas select{font-size:14px;cursor:pointer;font-weight:700}
+#ideas>.ib-title button,#ideas form button:last-child{background:#ffcf38;box-shadow:0 3px}
+.ib-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ib-lane{background:#f5e6bf;border-radius:16px;padding:12px;min-width:0;min-height:160px}
+.ib-lane:nth-child(2){background:#dfdaff}.ib-lane:nth-child(3){background:#c9edff}.ib-lane:nth-child(4){background:#bbefda}
+.ib-lane.over{outline:3px dashed}
+#ideas h3{margin:0 0 13px;font-size:17px}
+#ideas h3 span{background:#fff9;padding:2px 7px;border-radius:9px;font-size:14px}
+#ideas article{background:white;border:2px solid;border-radius:12px;box-shadow:0 3px;padding:12px;font-size:16px;cursor:grab;overflow-wrap:anywhere;margin-bottom:14px}
+#ideas article p{margin:7px 0}
+#ideas select,#ideas input,#ideas textarea{display:block;width:100%;margin:7px 0 12px}
+#ideas article button,#ideas article a{background:none;border:0;text-decoration:underline;font-size:14px;color:inherit;padding:3px;font-weight:650}
+#ideas dialog{background:#fff9ed;color:inherit;border:2px solid;border-radius:18px;width:min(390px,95%);padding:22px}
+#ideas dialog::backdrop{background:#17244188}
+#ideas label{display:block;margin:15px 0}
+#ideas small{display:block;margin-top:8px}
+@media(max-width:880px){.ib-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:470px){.ib-grid{grid-template-columns:1fr}}
