@@ -1,13 +1,13 @@
 (() => {
   const root = new URL('.', document.currentScript.src)
   const page = document.body.dataset.page
-  const pages = [['home','All builds',''],['tumble','Tumble','tumble/'],['truck','Truck Race','truck-race/']]
+  const pages = [['home','Fun Builds',''],['tumble','Tumble','tumble/'],['truck','Truck Race','truck-race/']]
   const bar = document.createElement('div')
   bar.className = 'fb-bar'
   bar.setAttribute('role','navigation')
   bar.setAttribute('aria-label','Fun Builds')
   bar.innerHTML = `<div class="fb-inner">
-    <a class="fb-brand" href="${root}"><img width="46" height="46" alt="" src="${root}brand.svg">Fun Builds<span>.</span></a>
+    <a class="fb-brand" href="https://growthoverflow.ai/"><svg width="27" height="27" viewBox="44 60 168 140" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" d="M68 176 128 148 188 176M82 139 128 117 174 139M96 104 128 89 160 104"/></svg>Growth Overflow</a>
     <div class="fb-links">${pages.map(([id,title,path]) =>
       `<a href="${root}${path}" ${id===page?'aria-current="page"':''}>${title}</a>`).join('')}
     </div></div>`
@@ -37,7 +37,7 @@
   bar.onclick = e => {
     const a=e.target.closest('a')
     if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
-    if(a.matches('[aria-current]')||(page==='home'&&a.matches('.fb-brand'))){
+    if(a.matches('[aria-current]')){
       e.preventDefault()
       window.scrollTo(0,0)
     }else if(page!=='home'&&changed){
